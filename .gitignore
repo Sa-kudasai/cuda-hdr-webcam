@@ -1,0 +1,11 @@
+# Ignore the build folder and any executables
+build/
+*.exe
+*.dll
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore CMake cache files just in case
+CMakeCache.txt
+CMakeFiles/
